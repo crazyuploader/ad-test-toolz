@@ -208,7 +208,7 @@ importers:
         version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)
       globals:
         specifier: ^17.14.0
-        version: 17.14.0
+        version: 17.15.0
       html-loader:
         specifier: ^5.1.0
         version: 5.1.0(webpack@5.113.0)
@@ -1245,8 +1245,8 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   gopd@1.2.0:
@@ -3274,7 +3274,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   gopd@1.2.0: {}
 
