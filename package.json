@@ -3,7 +3,7 @@
 	"version": "3.2.0",
 	"private": true,
 	"description": "A set of accessible web tools",
-	"packageManager": "pnpm@12.28.0",
+	"packageManager": "pnpm@12.29.0",
 	"engines": {
 		"node": ">=22"
 	},
