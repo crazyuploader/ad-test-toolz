@@ -36,7 +36,7 @@
 		"mini-css-extract-plugin": "^2.10.2",
 		"prettier": "^3.10.1",
 		"purgecss": "^9.1.0",
-		"sass": "^1.108.2",
+		"sass": "^2.0.0",
 		"sass-loader": "^17.1.0",
 		"template-ejs-loader": "^0.9.4",
 		"terser-webpack-plugin": "^5.6.1",
